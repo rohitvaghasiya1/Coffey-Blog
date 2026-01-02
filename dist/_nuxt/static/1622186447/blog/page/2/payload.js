@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/blog/page/2", {data:[{posts:[],postLength:-6}],fetch:{},mutations:void 0});
